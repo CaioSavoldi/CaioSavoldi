@@ -4,11 +4,18 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+## Habilidades
+
+| Tecnologia | Nível |
+|:---|:---|
+| Java | ![60%](https://progress-bar.xyz/60/?title=60%25&width=200&color=4a5568&background=2d3748) |
+| SQL | ![60%](https://progress-bar.xyz/60/?title=60%25&width=200&color=4a5568&background=2d3748) |
+| Python | ![40%](https://progress-bar.xyz/40/?title=40%25&width=200&color=4a5568&background=2d3748) |
+
+<br>
+
 <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/INTELLIJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
 
 <br><br>
